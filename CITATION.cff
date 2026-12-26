@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this linter or public-data hygiene memo in research or data audits, please cite it as below."
+type: software
+title: "TMSIS Hygiene Linter: Zero-PII Pre-Flight Checks for HHS OpenData, CMS T-MSIS, and HHS-OIG LEIE"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+authors:
+  - family-names: Singh
+    given-names: Karan
+    orcid: "https://orcid.org/0009-0001-9422-5934"
+    email: "karan@domainfa.com"
+repository-code: "https://github.com/krn17/tmsis-hygiene-linter"
+keywords:
+  - medicaid
+  - t-msis
+  - hhs-opendata
+  - oig-leie
+  - data-hygiene
+  - npi
+  - linter
+  - zero-pii
+abstract: "Standalone Python 3.8+ standard-library pre-flight linter implementing deterministic checks for six quantified public-data hygiene traps observed across 325.6 million public federal healthcare records from HHS OpenData, CMS T-MSIS, CMS Medicare Revocations, and HHS-OIG LEIE, bundled with synthetic validation fixtures, positive and negative unit tests, a zero-PII verifier, and a provider-redacted technical memo."

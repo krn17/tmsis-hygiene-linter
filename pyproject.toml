@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmsis-hygiene-linter"
+version = "1.0.0"
+description = "Zero-PII stdlib pre-flight linter for six quantified public-data hygiene traps in HHS OpenData, CMS T-MSIS, and HHS-OIG LEIE CSV releases."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Karan Singh", email = "karan@domainfa.com" },
+]
+keywords = ["medicaid", "t-msis", "hhs-opendata", "oig-leie", "data-hygiene", "npi", "linter"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/krn17/tmsis-hygiene-linter"
+Author = "https://orcid.org/0009-0001-9422-5934"
+
+[project.scripts]
+tmsis-lint = "tmsis_hygiene_linter:main"
+
+[tool.setuptools]
+py-modules = ["tmsis_hygiene_linter"]

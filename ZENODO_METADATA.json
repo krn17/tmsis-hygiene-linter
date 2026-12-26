@@ -1,0 +1,35 @@
+{
+  "title": "TMSIS Hygiene Linter v1.0.0: Zero-PII Pre-Flight Checks for HHS OpenData, CMS T-MSIS, and HHS-OIG LEIE",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "description": "Standalone Python 3.8+ standard-library pre-flight linter implementing deterministic checks for six quantified public-data hygiene traps observed across 325.6 million public federal healthcare records (opendata.hhs.gov, data.medicaid.gov, HHS-OIG LEIE, CMS Medicare Revocations, CMS NADAC 2024, and CMS NPPES API v2.1). Includes synthetic fixtures for all five supported CSV schemas (hcpcs, ndc, enrl, rev, leie), unit tests with positive and negative test fixtures, a recursive zero-PII scanner, and a provider-redacted technical memo. Contains zero real provider names, zero real assigned NPIs, and zero PII/PHI.",
+  "creators": [
+    {
+      "name": "Singh, Karan",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-9422-5934"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Medicaid",
+    "T-MSIS",
+    "HHS OpenData",
+    "OIG LEIE",
+    "healthcare data hygiene",
+    "NPI Luhn validation",
+    "pre-flight linter",
+    "zero-PII"
+  ],
+  "notes": "Zero real provider names, zero real assigned NPIs, zero private data, and zero accusations of fraud or misconduct. All trap #2 placeholder NDC documentation is credited verbatim to HHS official caveats.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/krn17/tmsis-hygiene-linter",
+      "relation": "isCompiledBy",
+      "scheme": "url"
+    }
+  ]
+}
